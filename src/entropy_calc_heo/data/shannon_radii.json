@@ -1,0 +1,27 @@
+{
+  "sources": [
+    "R. D. Shannon, Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides, Acta Crystallographica A32, 751-767 (1976).",
+    "CrystalMaker Software, Shannon ionic radii table: https://crystalmaker.com/support/tutorials/atomic-radii/index.html"
+  ],
+  "notes": "Starter Shannon effective ionic radii in angstroms. Spin-state distinctions are collapsed to common high-spin octahedral values where applicable; users should add project-specific values with the radii add command.",
+  "radii": {
+    "Mg": {"2": {"6": 0.72}},
+    "Ni": {"2": {"6": 0.69}, "3": {"6": 0.56}},
+    "Co": {"2": {"6": 0.745}, "3": {"6": 0.61}},
+    "Cu": {"2": {"6": 0.73}},
+    "Zn": {"2": {"6": 0.74}},
+    "Mn": {"2": {"6": 0.83}, "3": {"6": 0.645}, "4": {"6": 0.53}},
+    "Fe": {"2": {"6": 0.78}, "3": {"6": 0.645}},
+    "Cr": {"3": {"6": 0.615}},
+    "Al": {"3": {"6": 0.535}},
+    "Ga": {"3": {"6": 0.62}},
+    "Sc": {"3": {"6": 0.745, "8": 0.87}},
+    "In": {"3": {"6": 0.8}},
+    "Ti": {"4": {"6": 0.605}},
+    "La": {"3": {"6": 1.032, "8": 1.16, "12": 1.36}},
+    "Sr": {"2": {"6": 1.18, "8": 1.26, "12": 1.44}},
+    "Ca": {"2": {"6": 1.0, "8": 1.12, "12": 1.34}},
+    "Ba": {"2": {"6": 1.35, "8": 1.42, "12": 1.61}},
+    "Nd": {"3": {"6": 0.983, "8": 1.109, "12": 1.27}}
+  }
+}
